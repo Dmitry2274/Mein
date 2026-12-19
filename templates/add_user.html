@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="static\style.css">
+</head>
+<body>
+  <div class="auth-card">
+    <h1>Регистрация</h1>
+    <p class="subtitle">Создайте аккаунт, чтобы продолжить</p>
+
+    <form class="auth-form" action="/" method="post">
+      <div class="field">
+        <label for="name">Имя</label>
+        <input type="text" id="name" name="name" placeholder="Как вас зовут?" required>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      </div>
+
+      <div class="field">
+        <label for="password">Пароль</label>
+        <input type="password" id="password" name="password" placeholder="Минимум 8 символов" minlength="8" required>
+      </div>
+
+      <label class="checkbox">
+        <input type="checkbox" name="terms" required>
+        <span>Я согласен с мнимыми условиями</span>
+      </label>
+
+      <button type="submit" class="btn">Зарегистрироваться</button>
+    </form>
+
+    <p class="footer-link">Уже есть аккаунт? <a href="/login">Войти</a></p>
+  </div>
+</body>
+</html>
